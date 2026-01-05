@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Weiterleitung</title>
+  <script>
+    const links = [
+      "https://forms.office.com/e/piHQyS82XH",
+      "https://forms.office.com/Pages/ResponsePage.aspx?id=JwBhZ8MatkmGQczYPOGwH7f7JdmJNOBJscoeyrdzYe1UN1BNWlpHR0c5VkhWMFJBNzk4TjhLOVU1TC4u",
+      "https://forms.office.com/Pages/ResponsePage.aspx?id=JwBhZ8MatkmGQczYPOGwH7f7JdmJNOBJscoeyrdzYe1UMjE1VFVGMzlCWUVXMTg0UkNFNTBLUVlCMS4u",
+      "https://forms.office.com/Pages/ResponsePage.aspx?id=JwBhZ8MatkmGQczYPOGwH7f7JdmJNOBJscoeyrdzYe1UQjM2Vzg2QUxEVFE5VklFWFQ0V00wUDBLQS4u"
+    ];
+    const zufall = Math.floor(Math.random() * links.length);
+    window.location.href = links[zufall];
+  </script>
+</head>
+<body>
+  <p>Sie werden weitergeleitet…</p>
+</body>
+</html>
